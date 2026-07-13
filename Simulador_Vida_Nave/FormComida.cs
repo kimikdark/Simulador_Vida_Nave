@@ -12,9 +12,13 @@ namespace Simulador_Vida_Nave
 {
     public partial class FormComida : Form
     {
+        EstadoJogo estado = new EstadoJogo();
+
         public FormComida()
         {
             InitializeComponent();
+
+            lblDinheiro.Text = "Dinheiro: " + estado.Dinheiro.ToString("F2");
         }
 
         private void button11_Click(object sender, EventArgs e)
@@ -34,6 +38,21 @@ namespace Simulador_Vida_Nave
         private void button1_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            if (estado.Dinheiro >= 10)
+            {
+                estado.Dinheiro -= 10;      // Tira 10€ ao dinheiro
+                estado.Fome += 20;          // Aumenta a fome (saciedade) em 20
+                estado.Energia += 10;       // Dá um pouco de energia
+
+            }
+            else
+            {
+                MessageBox.Show("Não tens dinheiro suficiente para comprar Peixe!");
+            }
         }
     }
 }

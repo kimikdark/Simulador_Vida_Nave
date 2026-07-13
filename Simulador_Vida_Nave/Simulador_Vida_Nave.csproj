@@ -112,6 +112,7 @@
     </Compile>
     <EmbeddedResource Include="Simulador_Sobrevivencia.resx">
       <DependentUpon>Simulador_Sobrevivencia.cs</DependentUpon>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>

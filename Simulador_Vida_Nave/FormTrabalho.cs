@@ -12,16 +12,32 @@ namespace Simulador_Vida_Nave
 {
     public partial class FormTrabalho : Form
     {
-        public FormTrabalho()
+        private EstadoJogo _estado;
+        public FormTrabalho(EstadoJogo estadoRecebido)
         {
             InitializeComponent();
+            _estado = estadoRecebido;
+        }
+
+        private void AtualizarDisplay()
+        {
+            lblDinheiro.Text = $"Dinheiro: {_estado.Dinheiro.ToString("C")}";
+            pbEnergia.Text = $"Energia: {_estado.Energia}";
+            pbVitalidade.Text = $"Vitalidade: {_estado.Vitalidade}";
         }
 
         private void button11_Click(object sender, EventArgs e)
         {
             this.Hide();
-            Simulador_Sobrevivencia frm_Form_Simulador_Sobrevivencia = new Simulador_Sobrevivencia();
-            frm_Form_Simulador_Sobrevivencia.Show();
+            Simulador_Sobrevivencia form = new Simulador_Sobrevivencia(_estado);
+            form.Show();
+        }
+
+        private void btnMinerar_Click(object sender, EventArgs e)
+        {
+            _estado.AtualizarPropriedades(energia: -10, vitalidade: -5, dinheiro: 50.00);
+
+            AtualizarDisplay();
         }
     }
 }

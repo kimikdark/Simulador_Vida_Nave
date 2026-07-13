@@ -12,11 +12,26 @@ namespace Simulador_Vida_Nave
 {
     public partial class Simulador_Sobrevivencia : Form
     {
+        private EstadoJogo _estado;
         public static int Dinheiro;
 
         public Simulador_Sobrevivencia()
         {
             InitializeComponent();
+            _estado = new EstadoJogo();
+            AtualizarDisplay();
+        }
+
+        public Simulador_Sobrevivencia(EstadoJogo estadoRecebido)
+        {
+            InitializeComponent();
+            _estado = estadoRecebido;
+            AtualizarDisplay();
+        }
+
+        private void AtualizarDisplay()
+        {
+            lblDinheiro.Text = $"Dinheiro: {_estado.Dinheiro.ToString("C")}";
         }
 
         private void button7_Click(object sender, EventArgs e)
@@ -34,15 +49,15 @@ namespace Simulador_Vida_Nave
 
         private void lbl_dinheiro_Click(object sender, EventArgs e)
         {
-            Dinheiro = int.Parse(lbl_dinheiro.Text);
-            lbl_dinheiro.Text = Dinheiro.ToString() + "€";
+            Dinheiro = int.Parse(lblDinheiro.Text);
+            lblDinheiro.Text = Dinheiro.ToString() + "€";
         }
 
         private void button3_Click(object sender, EventArgs e)
         {
             this.Hide();
-            FormTrabalho frm_form2 = new FormTrabalho();
-            frm_form2.Show();
+            FormTrabalho form = new FormTrabalho(_estado);
+            form.Show();
         }
 
         private void button5_Click(object sender, EventArgs e)
@@ -65,5 +80,3 @@ namespace Simulador_Vida_Nave
         }
     }
 }
-
-// Como transmitir entre Forms:   https://www.youtube.com/watch?v=X_DQC9swPlo
