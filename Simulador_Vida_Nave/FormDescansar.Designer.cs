@@ -48,6 +48,7 @@
             this.pbEnergia = new System.Windows.Forms.ProgressBar();
             this.label5 = new System.Windows.Forms.Label();
             this.pbFome = new System.Windows.Forms.ProgressBar();
+            this.button4 = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -102,18 +103,20 @@
             this.button1.TabIndex = 25;
             this.button1.Text = "Ir Dormir";
             this.button1.UseVisualStyleBackColor = false;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // button2
             // 
             this.button2.BackColor = System.Drawing.Color.LightGray;
             this.button2.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.Location = new System.Drawing.Point(72, 266);
+            this.button2.Location = new System.Drawing.Point(244, 68);
             this.button2.Margin = new System.Windows.Forms.Padding(4);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(147, 75);
             this.button2.TabIndex = 26;
-            this.button2.Text = "Pedir que assumam o meu turno";
+            this.button2.Text = "Fazer uma sesta";
             this.button2.UseVisualStyleBackColor = false;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // button3
             // 
@@ -124,8 +127,9 @@
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(147, 75);
             this.button3.TabIndex = 27;
-            this.button3.Text = "fazer uma sesta";
+            this.button3.Text = "Ouvir ruido branco";
             this.button3.UseVisualStyleBackColor = false;
+            this.button3.Click += new System.EventHandler(this.button3_Click);
             // 
             // groupBox1
             // 
@@ -282,11 +286,25 @@
             this.pbFome.TabIndex = 0;
             this.pbFome.Value = 60;
             // 
+            // button4
+            // 
+            this.button4.BackColor = System.Drawing.Color.LightGray;
+            this.button4.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button4.Location = new System.Drawing.Point(244, 169);
+            this.button4.Margin = new System.Windows.Forms.Padding(4);
+            this.button4.Name = "button4";
+            this.button4.Size = new System.Drawing.Size(147, 75);
+            this.button4.TabIndex = 39;
+            this.button4.Text = "Não fazer nada";
+            this.button4.UseVisualStyleBackColor = false;
+            this.button4.Click += new System.EventHandler(this.button4_Click);
+            // 
             // FormDescansar
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackgroundImage = global::Simulador_Vida_Nave.Properties.Resources.nave;
             this.ClientSize = new System.Drawing.Size(1258, 669);
+            this.Controls.Add(this.button4);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button2);
@@ -330,5 +348,6 @@
         private System.Windows.Forms.ProgressBar pbEnergia;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.ProgressBar pbFome;
+        private System.Windows.Forms.Button button4;
     }
 }
