@@ -17,13 +17,17 @@ namespace Simulador_Vida_Nave
         {
             InitializeComponent();
             _estado = estadoRecebido;
+            AtualizarDisplay();
         }
 
         private void AtualizarDisplay()
         {
             lblDinheiro.Text = $"Dinheiro: {_estado.Dinheiro.ToString("C")}";
-            pbEnergia.Text = $"Energia: {_estado.Energia}";
-            pbVitalidade.Text = $"Vitalidade: {_estado.Vitalidade}";
+            pbEnergia.Value = _estado.Energia;
+            pbVitalidade.Value = _estado.Vitalidade;
+            pbRepuracao.Value = _estado.Reputacao;
+            pbFelicidade.Value = _estado.Felicidade;
+            pbFome.Value = _estado.Fome;
         }
 
         private void button11_Click(object sender, EventArgs e)
@@ -35,9 +39,32 @@ namespace Simulador_Vida_Nave
 
         private void btnMinerar_Click(object sender, EventArgs e)
         {
-            _estado.AtualizarPropriedades(energia: -10, vitalidade: -5, dinheiro: 50.00);
-
+            _estado.AtualizarPropriedades(energia: -10, vitalidade: -25, dinheiro: 50.00);
             AtualizarDisplay();
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            _estado.AtualizarPropriedades(energia: -10, reputacao: -15, dinheiro: 25.00);
+            AtualizarDisplay();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            _estado.AtualizarPropriedades(energia: -15, felicidade: -10, dinheiro: 35.00);
+            AtualizarDisplay();
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            _estado.AtualizarPropriedades(energia: -10, fome: -5, dinheiro: 10.00);
+            AtualizarDisplay();
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Deseja mesmo desistir da missão?");
+            Application.Exit();
         }
     }
 }

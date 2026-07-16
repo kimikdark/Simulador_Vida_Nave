@@ -35,8 +35,8 @@
             this.button4 = new System.Windows.Forms.Button();
             this.button5 = new System.Windows.Forms.Button();
             this.button6 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
+            this.btnExercicio = new System.Windows.Forms.Button();
+            this.btnBoardGames = new System.Windows.Forms.Button();
             this.button1 = new System.Windows.Forms.Button();
             this.label4 = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
@@ -103,8 +103,9 @@
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(157, 70);
             this.button4.TabIndex = 36;
-            this.button4.Text = "Conversar com um Amigo";
+            this.button4.Text = "...";
             this.button4.UseVisualStyleBackColor = false;
+            this.button4.Click += new System.EventHandler(this.button4_Click);
             // 
             // button5
             // 
@@ -115,8 +116,9 @@
             this.button5.Name = "button5";
             this.button5.Size = new System.Drawing.Size(157, 70);
             this.button5.TabIndex = 35;
-            this.button5.Text = "Ler Qualquer Coisa";
+            this.button5.Text = "Beber água no Espaço";
             this.button5.UseVisualStyleBackColor = false;
+            this.button5.Click += new System.EventHandler(this.button5_Click);
             // 
             // button6
             // 
@@ -127,32 +129,35 @@
             this.button6.Name = "button6";
             this.button6.Size = new System.Drawing.Size(157, 70);
             this.button6.TabIndex = 34;
-            this.button6.Text = "Perturbar os Outros";
+            this.button6.Text = "Ler um livro";
             this.button6.UseVisualStyleBackColor = false;
+            this.button6.Click += new System.EventHandler(this.button6_Click);
             // 
-            // button3
+            // btnExercicio
             // 
-            this.button3.BackColor = System.Drawing.Color.LightGray;
-            this.button3.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.Location = new System.Drawing.Point(75, 252);
-            this.button3.Margin = new System.Windows.Forms.Padding(4);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(157, 70);
-            this.button3.TabIndex = 33;
-            this.button3.Text = "Contar Piada";
-            this.button3.UseVisualStyleBackColor = false;
+            this.btnExercicio.BackColor = System.Drawing.Color.LightGray;
+            this.btnExercicio.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnExercicio.Location = new System.Drawing.Point(75, 252);
+            this.btnExercicio.Margin = new System.Windows.Forms.Padding(4);
+            this.btnExercicio.Name = "btnExercicio";
+            this.btnExercicio.Size = new System.Drawing.Size(157, 70);
+            this.btnExercicio.TabIndex = 33;
+            this.btnExercicio.Text = "Fazer Exercício";
+            this.btnExercicio.UseVisualStyleBackColor = false;
+            this.btnExercicio.Click += new System.EventHandler(this.btnExercicio_Click);
             // 
-            // button2
+            // btnBoardGames
             // 
-            this.button2.BackColor = System.Drawing.Color.LightGray;
-            this.button2.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.Location = new System.Drawing.Point(75, 174);
-            this.button2.Margin = new System.Windows.Forms.Padding(4);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(157, 70);
-            this.button2.TabIndex = 32;
-            this.button2.Text = "Ajudar Colega";
-            this.button2.UseVisualStyleBackColor = false;
+            this.btnBoardGames.BackColor = System.Drawing.Color.LightGray;
+            this.btnBoardGames.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBoardGames.Location = new System.Drawing.Point(75, 174);
+            this.btnBoardGames.Margin = new System.Windows.Forms.Padding(4);
+            this.btnBoardGames.Name = "btnBoardGames";
+            this.btnBoardGames.Size = new System.Drawing.Size(157, 70);
+            this.btnBoardGames.TabIndex = 32;
+            this.btnBoardGames.Text = "Board Games";
+            this.btnBoardGames.UseVisualStyleBackColor = false;
+            this.btnBoardGames.Click += new System.EventHandler(this.button2_Click);
             // 
             // button1
             // 
@@ -163,8 +168,9 @@
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(157, 70);
             this.button1.TabIndex = 31;
-            this.button1.Text = "Conhecer colegas";
+            this.button1.Text = "Ver um Filme";
             this.button1.UseVisualStyleBackColor = false;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // label4
             // 
@@ -330,8 +336,8 @@
             this.Controls.Add(this.button4);
             this.Controls.Add(this.button5);
             this.Controls.Add(this.button6);
-            this.Controls.Add(this.button3);
-            this.Controls.Add(this.button2);
+            this.Controls.Add(this.btnExercicio);
+            this.Controls.Add(this.btnBoardGames);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.button11);
             this.Controls.Add(this.button10);
@@ -359,8 +365,8 @@
         private System.Windows.Forms.Button button4;
         private System.Windows.Forms.Button button5;
         private System.Windows.Forms.Button button6;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button btnExercicio;
+        private System.Windows.Forms.Button btnBoardGames;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label8;

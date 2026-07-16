@@ -30,8 +30,8 @@ namespace Simulador_Vida_Nave
             {
                 timer1.Stop();
                 this.Hide();
-                Simulador_Sobrevivencia frm_Form_Simulador_Sobrevivencia = new Simulador_Sobrevivencia();
-                frm_Form_Simulador_Sobrevivencia.Show();
+                Simulador_Sobrevivencia form = new Simulador_Sobrevivencia();
+                form.Show();
             }
             else
             {

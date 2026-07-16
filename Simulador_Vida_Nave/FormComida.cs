@@ -12,20 +12,29 @@ namespace Simulador_Vida_Nave
 {
     public partial class FormComida : Form
     {
-        EstadoJogo estado = new EstadoJogo();
+        private EstadoJogo _estado;
 
-        public FormComida()
+        public FormComida(EstadoJogo estadoRecebido)
         {
             InitializeComponent();
-
-            lblDinheiro.Text = "Dinheiro: " + estado.Dinheiro.ToString("F2");
+            _estado = estadoRecebido;
+            AtualizarDisplay();
+        }
+        private void AtualizarDisplay()
+        {
+            lblDinheiro.Text = $"Dinheiro: {_estado.Dinheiro.ToString("C")}";
+            pbEnergia.Value = _estado.Energia;
+            pbVitalidade.Value = _estado.Vitalidade;
+            pbRepuracao.Value = _estado.Reputacao;
+            pbFelicidade.Value = _estado.Felicidade;
+            pbFome.Value = _estado.Fome;
         }
 
         private void button11_Click(object sender, EventArgs e)
         {
             this.Hide();
-            Simulador_Sobrevivencia frm_Form_Simulador_Sobrevivencia = new Simulador_Sobrevivencia();
-            frm_Form_Simulador_Sobrevivencia.Show();
+            Simulador_Sobrevivencia form = new Simulador_Sobrevivencia(_estado);
+            form.Show();
 
         }
 
@@ -40,13 +49,12 @@ namespace Simulador_Vida_Nave
 
         }
 
-        private void button5_Click(object sender, EventArgs e)
+        private void button5_Click(object sender, EventArgs e)            
         {
-            if (estado.Dinheiro >= 10)
+            if (_estado.Dinheiro >= 10)
             {
-                estado.Dinheiro -= 10;      // Tira 10€ ao dinheiro
-                estado.Fome += 20;          // Aumenta a fome (saciedade) em 20
-                estado.Energia += 10;       // Dá um pouco de energia
+                _estado.AtualizarPropriedades(energia: +10, fome: +20, dinheiro: -10.00);
+                AtualizarDisplay();
 
             }
             else

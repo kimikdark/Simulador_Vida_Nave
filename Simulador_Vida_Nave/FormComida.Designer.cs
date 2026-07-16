@@ -30,20 +30,20 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormComida));
             this.groupBox3 = new System.Windows.Forms.GroupBox();
-            this.button7 = new System.Windows.Forms.Button();
-            this.button8 = new System.Windows.Forms.Button();
-            this.button9 = new System.Windows.Forms.Button();
+            this.btnDoces = new System.Windows.Forms.Button();
+            this.btnFruta = new System.Windows.Forms.Button();
+            this.btnBolo = new System.Windows.Forms.Button();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button1 = new System.Windows.Forms.Button();
+            this.btnSopa = new System.Windows.Forms.Button();
+            this.btnSandes = new System.Windows.Forms.Button();
+            this.btnSalada = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button6 = new System.Windows.Forms.Button();
-            this.button5btn_Peixe = new System.Windows.Forms.Button();
+            this.btnVegetariano = new System.Windows.Forms.Button();
+            this.btnCarne = new System.Windows.Forms.Button();
+            this.btnPeixe = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
-            this.btn_sair = new System.Windows.Forms.Button();
-            this.btn_voltar = new System.Windows.Forms.Button();
+            this.btnSair = new System.Windows.Forms.Button();
+            this.btnVoltar = new System.Windows.Forms.Button();
             this.groupBox4 = new System.Windows.Forms.GroupBox();
             this.label4 = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
@@ -67,9 +67,9 @@
             // 
             this.groupBox3.BackColor = System.Drawing.SystemColors.ControlLightLight;
             this.groupBox3.BackgroundImage = global::Simulador_Vida_Nave.Properties.Resources.huDiDyr;
-            this.groupBox3.Controls.Add(this.button7);
-            this.groupBox3.Controls.Add(this.button8);
-            this.groupBox3.Controls.Add(this.button9);
+            this.groupBox3.Controls.Add(this.btnDoces);
+            this.groupBox3.Controls.Add(this.btnFruta);
+            this.groupBox3.Controls.Add(this.btnBolo);
             this.groupBox3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox3.ForeColor = System.Drawing.SystemColors.Control;
             this.groupBox3.Location = new System.Drawing.Point(874, 71);
@@ -81,49 +81,49 @@
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "Sobremesas";
             // 
-            // button7
+            // btnDoces
             // 
-            this.button7.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button7.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button7.Location = new System.Drawing.Point(8, 103);
-            this.button7.Margin = new System.Windows.Forms.Padding(4);
-            this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(147, 57);
-            this.button7.TabIndex = 21;
-            this.button7.Text = "Doces -1€";
-            this.button7.UseVisualStyleBackColor = false;
+            this.btnDoces.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.btnDoces.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDoces.Location = new System.Drawing.Point(8, 103);
+            this.btnDoces.Margin = new System.Windows.Forms.Padding(4);
+            this.btnDoces.Name = "btnDoces";
+            this.btnDoces.Size = new System.Drawing.Size(147, 57);
+            this.btnDoces.TabIndex = 21;
+            this.btnDoces.Text = "Doces -1€";
+            this.btnDoces.UseVisualStyleBackColor = false;
             // 
-            // button8
+            // btnFruta
             // 
-            this.button8.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button8.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button8.Location = new System.Drawing.Point(8, 39);
-            this.button8.Margin = new System.Windows.Forms.Padding(4);
-            this.button8.Name = "button8";
-            this.button8.Size = new System.Drawing.Size(147, 57);
-            this.button8.TabIndex = 19;
-            this.button8.Text = "Fruta -1€";
-            this.button8.UseVisualStyleBackColor = false;
+            this.btnFruta.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.btnFruta.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnFruta.Location = new System.Drawing.Point(8, 39);
+            this.btnFruta.Margin = new System.Windows.Forms.Padding(4);
+            this.btnFruta.Name = "btnFruta";
+            this.btnFruta.Size = new System.Drawing.Size(147, 57);
+            this.btnFruta.TabIndex = 19;
+            this.btnFruta.Text = "Fruta -1€";
+            this.btnFruta.UseVisualStyleBackColor = false;
             // 
-            // button9
+            // btnBolo
             // 
-            this.button9.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button9.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button9.Location = new System.Drawing.Point(8, 167);
-            this.button9.Margin = new System.Windows.Forms.Padding(4);
-            this.button9.Name = "button9";
-            this.button9.Size = new System.Drawing.Size(147, 57);
-            this.button9.TabIndex = 20;
-            this.button9.Text = "Fatia de Bolo -2€";
-            this.button9.UseVisualStyleBackColor = false;
+            this.btnBolo.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.btnBolo.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBolo.Location = new System.Drawing.Point(8, 167);
+            this.btnBolo.Margin = new System.Windows.Forms.Padding(4);
+            this.btnBolo.Name = "btnBolo";
+            this.btnBolo.Size = new System.Drawing.Size(147, 57);
+            this.btnBolo.TabIndex = 20;
+            this.btnBolo.Text = "Fatia de Bolo -2€";
+            this.btnBolo.UseVisualStyleBackColor = false;
             // 
             // groupBox2
             // 
             this.groupBox2.BackColor = System.Drawing.SystemColors.ControlLightLight;
             this.groupBox2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("groupBox2.BackgroundImage")));
-            this.groupBox2.Controls.Add(this.button3);
-            this.groupBox2.Controls.Add(this.button2);
-            this.groupBox2.Controls.Add(this.button1);
+            this.groupBox2.Controls.Add(this.btnSopa);
+            this.groupBox2.Controls.Add(this.btnSandes);
+            this.groupBox2.Controls.Add(this.btnSalada);
             this.groupBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox2.ForeColor = System.Drawing.SystemColors.Control;
             this.groupBox2.Location = new System.Drawing.Point(25, 71);
@@ -135,50 +135,50 @@
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Snacks/Acompanhamentos";
             // 
-            // button3
+            // btnSopa
             // 
-            this.button3.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button3.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.Location = new System.Drawing.Point(8, 169);
-            this.button3.Margin = new System.Windows.Forms.Padding(4);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(147, 57);
-            this.button3.TabIndex = 15;
-            this.button3.Text = "Sopa -5€";
-            this.button3.UseVisualStyleBackColor = false;
+            this.btnSopa.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.btnSopa.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSopa.Location = new System.Drawing.Point(8, 169);
+            this.btnSopa.Margin = new System.Windows.Forms.Padding(4);
+            this.btnSopa.Name = "btnSopa";
+            this.btnSopa.Size = new System.Drawing.Size(147, 57);
+            this.btnSopa.TabIndex = 15;
+            this.btnSopa.Text = "Sopa -5€";
+            this.btnSopa.UseVisualStyleBackColor = false;
             // 
-            // button2
+            // btnSandes
             // 
-            this.button2.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button2.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.Location = new System.Drawing.Point(8, 105);
-            this.button2.Margin = new System.Windows.Forms.Padding(4);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(147, 57);
-            this.button2.TabIndex = 14;
-            this.button2.Text = "Sandes -3€";
-            this.button2.UseVisualStyleBackColor = false;
+            this.btnSandes.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.btnSandes.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSandes.Location = new System.Drawing.Point(8, 105);
+            this.btnSandes.Margin = new System.Windows.Forms.Padding(4);
+            this.btnSandes.Name = "btnSandes";
+            this.btnSandes.Size = new System.Drawing.Size(147, 57);
+            this.btnSandes.TabIndex = 14;
+            this.btnSandes.Text = "Sandes -3€";
+            this.btnSandes.UseVisualStyleBackColor = false;
             // 
-            // button1
+            // btnSalada
             // 
-            this.button1.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button1.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(8, 41);
-            this.button1.Margin = new System.Windows.Forms.Padding(4);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(147, 57);
-            this.button1.TabIndex = 13;
-            this.button1.Text = "Salada -2€";
-            this.button1.UseVisualStyleBackColor = false;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
+            this.btnSalada.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.btnSalada.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSalada.Location = new System.Drawing.Point(8, 41);
+            this.btnSalada.Margin = new System.Windows.Forms.Padding(4);
+            this.btnSalada.Name = "btnSalada";
+            this.btnSalada.Size = new System.Drawing.Size(147, 57);
+            this.btnSalada.TabIndex = 13;
+            this.btnSalada.Text = "Salada -2€";
+            this.btnSalada.UseVisualStyleBackColor = false;
+            this.btnSalada.Click += new System.EventHandler(this.button1_Click);
             // 
             // groupBox1
             // 
             this.groupBox1.BackColor = System.Drawing.SystemColors.Control;
             this.groupBox1.BackgroundImage = global::Simulador_Vida_Nave.Properties.Resources.huDiDyr;
-            this.groupBox1.Controls.Add(this.button4);
-            this.groupBox1.Controls.Add(this.button6);
-            this.groupBox1.Controls.Add(this.button5btn_Peixe);
+            this.groupBox1.Controls.Add(this.btnVegetariano);
+            this.groupBox1.Controls.Add(this.btnCarne);
+            this.groupBox1.Controls.Add(this.btnPeixe);
             this.groupBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox1.ForeColor = System.Drawing.SystemColors.Control;
             this.groupBox1.Location = new System.Drawing.Point(447, 71);
@@ -190,42 +190,42 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Prato Principal";
             // 
-            // button4
+            // btnVegetariano
             // 
-            this.button4.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button4.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button4.Location = new System.Drawing.Point(8, 169);
-            this.button4.Margin = new System.Windows.Forms.Padding(4);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(147, 57);
-            this.button4.TabIndex = 18;
-            this.button4.Text = "Vegetariano -10€";
-            this.button4.UseVisualStyleBackColor = false;
+            this.btnVegetariano.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.btnVegetariano.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnVegetariano.Location = new System.Drawing.Point(8, 169);
+            this.btnVegetariano.Margin = new System.Windows.Forms.Padding(4);
+            this.btnVegetariano.Name = "btnVegetariano";
+            this.btnVegetariano.Size = new System.Drawing.Size(147, 57);
+            this.btnVegetariano.TabIndex = 18;
+            this.btnVegetariano.Text = "Vegetariano -10€";
+            this.btnVegetariano.UseVisualStyleBackColor = false;
             // 
-            // button6
+            // btnCarne
             // 
-            this.button6.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button6.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button6.Location = new System.Drawing.Point(8, 105);
-            this.button6.Margin = new System.Windows.Forms.Padding(4);
-            this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(147, 57);
-            this.button6.TabIndex = 16;
-            this.button6.Text = "Carne -10€";
-            this.button6.UseVisualStyleBackColor = false;
+            this.btnCarne.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.btnCarne.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCarne.Location = new System.Drawing.Point(8, 105);
+            this.btnCarne.Margin = new System.Windows.Forms.Padding(4);
+            this.btnCarne.Name = "btnCarne";
+            this.btnCarne.Size = new System.Drawing.Size(147, 57);
+            this.btnCarne.TabIndex = 16;
+            this.btnCarne.Text = "Carne -10€";
+            this.btnCarne.UseVisualStyleBackColor = false;
             // 
-            // button5btn_Peixe
+            // btnPeixe
             // 
-            this.button5btn_Peixe.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button5btn_Peixe.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button5btn_Peixe.Location = new System.Drawing.Point(8, 41);
-            this.button5btn_Peixe.Margin = new System.Windows.Forms.Padding(4);
-            this.button5btn_Peixe.Name = "button5btn_Peixe";
-            this.button5btn_Peixe.Size = new System.Drawing.Size(147, 57);
-            this.button5btn_Peixe.TabIndex = 17;
-            this.button5btn_Peixe.Text = "Peixe -10€";
-            this.button5btn_Peixe.UseVisualStyleBackColor = false;
-            this.button5btn_Peixe.Click += new System.EventHandler(this.button5_Click);
+            this.btnPeixe.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.btnPeixe.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnPeixe.Location = new System.Drawing.Point(8, 41);
+            this.btnPeixe.Margin = new System.Windows.Forms.Padding(4);
+            this.btnPeixe.Name = "btnPeixe";
+            this.btnPeixe.Size = new System.Drawing.Size(147, 57);
+            this.btnPeixe.TabIndex = 17;
+            this.btnPeixe.Text = "Peixe -10€";
+            this.btnPeixe.UseVisualStyleBackColor = false;
+            this.btnPeixe.Click += new System.EventHandler(this.button5_Click);
             // 
             // label1
             // 
@@ -241,34 +241,34 @@
             this.label1.TabIndex = 13;
             this.label1.Text = "O que deseja comer?";
             // 
-            // btn_sair
+            // btnSair
             // 
-            this.btn_sair.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.btn_sair.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.btn_sair.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btn_sair.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_sair.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btn_sair.Location = new System.Drawing.Point(33, 578);
-            this.btn_sair.Margin = new System.Windows.Forms.Padding(4);
-            this.btn_sair.Name = "btn_sair";
-            this.btn_sair.Size = new System.Drawing.Size(272, 52);
-            this.btn_sair.TabIndex = 21;
-            this.btn_sair.Text = "Abandonar Missão";
-            this.btn_sair.UseVisualStyleBackColor = false;
-            this.btn_sair.Click += new System.EventHandler(this.button10_Click);
+            this.btnSair.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.btnSair.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.btnSair.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnSair.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSair.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.btnSair.Location = new System.Drawing.Point(33, 578);
+            this.btnSair.Margin = new System.Windows.Forms.Padding(4);
+            this.btnSair.Name = "btnSair";
+            this.btnSair.Size = new System.Drawing.Size(272, 52);
+            this.btnSair.TabIndex = 21;
+            this.btnSair.Text = "Abandonar Missão";
+            this.btnSair.UseVisualStyleBackColor = false;
+            this.btnSair.Click += new System.EventHandler(this.button10_Click);
             // 
-            // btn_voltar
+            // btnVoltar
             // 
-            this.btn_voltar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_voltar.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btn_voltar.Location = new System.Drawing.Point(33, 518);
-            this.btn_voltar.Margin = new System.Windows.Forms.Padding(4);
-            this.btn_voltar.Name = "btn_voltar";
-            this.btn_voltar.Size = new System.Drawing.Size(272, 53);
-            this.btn_voltar.TabIndex = 22;
-            this.btn_voltar.Text = "Voltar para a Nave";
-            this.btn_voltar.UseVisualStyleBackColor = true;
-            this.btn_voltar.Click += new System.EventHandler(this.button11_Click);
+            this.btnVoltar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnVoltar.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.btnVoltar.Location = new System.Drawing.Point(33, 518);
+            this.btnVoltar.Margin = new System.Windows.Forms.Padding(4);
+            this.btnVoltar.Name = "btnVoltar";
+            this.btnVoltar.Size = new System.Drawing.Size(272, 53);
+            this.btnVoltar.TabIndex = 22;
+            this.btnVoltar.Text = "Voltar para a Nave";
+            this.btnVoltar.UseVisualStyleBackColor = true;
+            this.btnVoltar.Click += new System.EventHandler(this.button11_Click);
             // 
             // groupBox4
             // 
@@ -427,14 +427,13 @@
             // 
             // FormComida
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.LightGray;
             this.BackgroundImage = global::Simulador_Vida_Nave.Properties.Resources.nave;
             this.ClientSize = new System.Drawing.Size(1258, 669);
             this.Controls.Add(this.groupBox4);
-            this.Controls.Add(this.btn_voltar);
-            this.Controls.Add(this.btn_sair);
+            this.Controls.Add(this.btnVoltar);
+            this.Controls.Add(this.btnSair);
             this.Controls.Add(this.groupBox3);
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);
@@ -461,20 +460,20 @@
         #endregion
 
         private System.Windows.Forms.GroupBox groupBox3;
-        private System.Windows.Forms.Button button7;
-        private System.Windows.Forms.Button button8;
-        private System.Windows.Forms.Button button9;
+        private System.Windows.Forms.Button btnDoces;
+        private System.Windows.Forms.Button btnFruta;
+        private System.Windows.Forms.Button btnBolo;
         private System.Windows.Forms.GroupBox groupBox2;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnSopa;
+        private System.Windows.Forms.Button btnSandes;
+        private System.Windows.Forms.Button btnSalada;
         private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button6;
-        private System.Windows.Forms.Button button5btn_Peixe;
+        private System.Windows.Forms.Button btnVegetariano;
+        private System.Windows.Forms.Button btnCarne;
+        private System.Windows.Forms.Button btnPeixe;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button btn_sair;
-        private System.Windows.Forms.Button btn_voltar;
+        private System.Windows.Forms.Button btnSair;
+        private System.Windows.Forms.Button btnVoltar;
         private System.Windows.Forms.GroupBox groupBox4;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label8;

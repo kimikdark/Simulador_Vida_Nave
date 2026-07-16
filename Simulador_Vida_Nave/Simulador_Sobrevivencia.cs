@@ -18,20 +18,24 @@ namespace Simulador_Vida_Nave
         public Simulador_Sobrevivencia()
         {
             InitializeComponent();
-            _estado = new EstadoJogo();
-            AtualizarDisplay();
+            _estado = new EstadoJogo(); //Cria o estado
         }
 
         public Simulador_Sobrevivencia(EstadoJogo estadoRecebido)
         {
             InitializeComponent();
-            _estado = estadoRecebido;
+            _estado = estadoRecebido; //Recebe o estado do outro formulário
             AtualizarDisplay();
         }
 
         private void AtualizarDisplay()
         {
             lblDinheiro.Text = $"Dinheiro: {_estado.Dinheiro.ToString("C")}";
+            pbFome.Value = _estado.Fome;
+            pbEnergia.Value = _estado.Energia;                        
+            pbFelicidade.Value = _estado.Felicidade;
+            pbRepuracao.Value = _estado.Reputacao;
+            pbVitalidade.Value = _estado.Vitalidade;
         }
 
         private void button7_Click(object sender, EventArgs e)
@@ -43,14 +47,13 @@ namespace Simulador_Vida_Nave
         private void button1_Click(object sender, EventArgs e)
         {
             this.Hide();
-            FormComida frm_Form_Comida = new FormComida();
+            FormComida frm_Form_Comida = new FormComida(_estado);
             frm_Form_Comida.Show();
         }
 
         private void lbl_dinheiro_Click(object sender, EventArgs e)
         {
-            Dinheiro = int.Parse(lblDinheiro.Text);
-            lblDinheiro.Text = Dinheiro.ToString() + "€";
+            
         }
 
         private void button3_Click(object sender, EventArgs e)
@@ -63,15 +66,15 @@ namespace Simulador_Vida_Nave
         private void button5_Click(object sender, EventArgs e)
         {
             this.Hide();
-            FormLazer frm_formLazer = new FormLazer();
-            frm_formLazer.Show();
+            FormLazer form = new FormLazer(_estado);
+            form.Show();
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
             this.Hide();
-            FormDescansar frm_formDescansar = new FormDescansar();
-            frm_formDescansar.Show();
+            FormDescansar form = new FormDescansar(_estado);
+            form.Show();
         }
 
         private void Simulador_Sobrevivencia_Load(object sender, EventArgs e)

@@ -75,6 +75,7 @@
             this.button6.TabIndex = 34;
             this.button6.Text = "Vender Dados (+25€)";
             this.button6.UseVisualStyleBackColor = false;
+            this.button6.Click += new System.EventHandler(this.button6_Click);
             // 
             // button3
             // 
@@ -86,6 +87,7 @@
             this.button3.TabIndex = 33;
             this.button3.Text = "Recolher Lixo (+10€)";
             this.button3.UseVisualStyleBackColor = false;
+            this.button3.Click += new System.EventHandler(this.button3_Click);
             // 
             // button2
             // 
@@ -97,6 +99,7 @@
             this.button2.TabIndex = 32;
             this.button2.Text = "Comércio Espacial (+35€)";
             this.button2.UseVisualStyleBackColor = false;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // btnMinerar
             // 
@@ -290,11 +293,11 @@
             this.button10.TabIndex = 22;
             this.button10.Text = "Abandonar Missão";
             this.button10.UseVisualStyleBackColor = false;
+            this.button10.Click += new System.EventHandler(this.button10_Click);
             // 
             // FormTrabalho
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackgroundImage = global::Simulador_Vida_Nave.Properties.Resources.transferir;
             this.ClientSize = new System.Drawing.Size(1258, 669);
             this.Controls.Add(this.groupBox1);
